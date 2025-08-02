@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.518,=D:\User Data\Projects\XE6 Component\WiseMedia Serial\WMLouth.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.408,=D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMLouth.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.885,D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMIStore.pas=D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMLyric.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.948,=D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMVikinX.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.164,D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMVikinX.pas=D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMNvision.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.785,D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMLouth.pas=D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMNvision.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.071,D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMNvision.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.148,=D:\User Data\Projects\XE3 Component\WiseMedia Serial\WMLouth.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.784,D:\User Data\Projects\XE3 Component\WiseMedia Serial\WMLyric.pas=D:\User Data\Projects\XE3 Component\WiseMedia Serial\WMLouth.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.524,D:\User Data\Projects\XE6 Component\WiseMedia Serial\WMIconLogo.pas=D:\User Data\Projects\XE6 Component\WiseMedia Serial\WMLouth.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.193,=D:\User Data\Projects\XE4 Component\WiseMedia Serial\WMLyric.pas</Transaction>
+  </Transactions>
+</BorlandProject>

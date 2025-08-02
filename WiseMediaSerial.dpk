@@ -1,0 +1,60 @@
+package WiseMediaSerial;
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$IMPLICITBUILD OFF}
+
+requires
+  designide,
+  vcl,
+  rtl;
+
+contains
+  WiseMediaSerialReg in 'WiseMediaSerialReg.pas',
+  WMSerial in 'WMSerial.pas',
+  WMLocal in 'WMLocal.pas',
+  WMOtariReel in 'WMOtariReel.pas',
+  WMDCCNewsScroll in 'WMDCCNewsScroll.pas',
+  WMDCCOtariReel in 'WMDCCOtariReel.pas',
+  WMDCCTools in 'WMDCCTools.pas',
+  WMSonyVCR in 'WMSonyVCR.pas',
+  WMDCCSonyVCR in 'WMDCCSonyVCR.pas',
+  WMNewsScroll in 'WMNewsScroll.pas',
+  WMDCCPinnacle in 'WMDCCPinnacle.pas',
+  WMMatrox in 'WMMatrox.pas',
+  WMDCCMatrox in 'WMDCCMatrox.pas',
+  WMPinnacle in 'WMPinnacle.pas',
+  WMIStore in 'WMIStore.pas',
+  WMDCCLouth in 'WMDCCLouth.pas',
+  WMGVGM2100 in 'WMGVGM2100.pas',
+  WMGVGRNP in 'WMGVGRNP.pas',
+  WMNvision in 'WMNvision.pas',
+  WMLyric in 'WMLyric.pas',
+  WMVikinX in 'WMVikinX.pas',
+  WMIconLogo in 'WMIconLogo.pas',
+  WMLouth in 'WMLouth.pas';
+
+end.
